@@ -6,6 +6,12 @@ Technical details on a release can be found in the corresponding [Changelog](htt
 
 ## Release 3.12.4-1
 ### Security
+- Closed vulnerabilities regarding Git and Mercurial repository imports
+- Closed vulnerabilities accessing Mercurial repositories
+- Closed vulnerability for the CLI
+
+## Release 3.12.4-1
+### Security
 - Closed vulnerability regarding Mercurial repository imports
 
 ## Release 3.12.2-3

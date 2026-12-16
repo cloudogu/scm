@@ -4,6 +4,12 @@ Im Folgenden finden Sie die Release Notes für das SCM-Manager-Dogu.
 
 Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://scm-manager.org/download/archive).
 
+## Release 3.12.6-1
+### Security
+- Sicherheitslücken im Kontext mit Git und Mercurial Repository Imports geschlossen
+- Sicherheitslücken beim Zugriff auf Mercurial Repositories geschlossen
+- Sicherheitslücke für die CLI geschlossen
+
 ## Release 3.12.4-1
 ### Security
 - Sicherheitslücke im Kontext mit Mercurial Repository Imports geschlossen
