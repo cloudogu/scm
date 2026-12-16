@@ -1,8 +1,8 @@
 FROM registry.cloudogu.com/official/java:17.0.21-3
 LABEL maintainer="sebastian.sdorra@cloudogu.com"
 
-ARG SCM_PKG_URL=https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/unix/3.12.4/unix-3.12.4.tar.gz
-ARG SCM_PKG_SHA256=e08f81c652b2a522061f78eedce6131f1dd1f341bf02248afbaa00406ae6afc6
+ARG SCM_PKG_URL=https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/unix/3.12.6/unix-3.12.6.tar.gz
+ARG SCM_PKG_SHA256=7a57db86af23c6b38c0e50ee7cdf26d3d7d89cabf4a3c6115b0efd23c9ef5364
 ARG SCM_CODE_EDITOR_PLUGIN_URL=https://packages.scm-manager.org/repository/plugin-releases/sonia/scm/plugins/scm-code-editor-plugin/3.0.0/scm-code-editor-plugin-3.0.0.smp
 ARG SCM_CODE_EDITOR_PLUGIN_SHA256=2d4821f1930bd19407a0bfc386edebc26f2cd03ef6a855e4bb7abaf8bb0a4220
 ARG SCM_SCRIPT_PLUGIN_URL=https://packages.scm-manager.org/repository/plugin-releases/sonia/scm/plugins/scm-script-plugin/3.2.1/scm-script-plugin-3.2.1.smp
